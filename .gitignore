@@ -1,0 +1,4 @@
+output/
+__pycache__/
+*.pyc
+_temp_linkedin_export.csv
